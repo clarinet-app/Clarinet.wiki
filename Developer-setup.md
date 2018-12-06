@@ -1,7 +1,7 @@
 **In order to make changes to Clarinet's code base please follow these one-time steps:**
 
 1. Install Matlab R2018b, Signal Processing and Curve Fitting Toolboxes
-1. Clone or Fork Clarinet's github repository on your local drive
+1. Clone Clarinet's github repository on your local drive, there are many tools you can use (commandline git, Github desktop, GitKraken), when correctly cloned you should be able to see the entire history of the repository: ![gitkraken](https://clarinet-app.github.io/Clarinet/images_wiki/gitkraken-clarinet.png)
 1. Start Matlab and include Clarinet's local folder and all subfolders in your Matlab's path
 
 ![matlab-path](https://clarinet-app.github.io/Clarinet/images_wiki/matlab-path.png)
