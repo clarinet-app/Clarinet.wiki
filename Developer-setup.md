@@ -10,8 +10,12 @@ From now on, every time you want to modify Clarinet's code base:
 1. Modify the source or the GUI using appdesigner
 1. Click "Run" to run Clarinet within matlab's debugger environment
 
+![appdesigner](https://clarinet-app.github.io/Clarinet/images_wiki/appdesigner-main.png)
+
 In order to package Clarinet into a Matlab app:
 1. Start Matlab, then type "appdesiger" and open "Clarinet.mlapp"
 1. Click "Share" and select the first option "Matlab app"
 1. Allow a few seconds for the dependecy inspector to check all files to include
 1. Click "Package" to create a single Clarinet.mlappinstall file to deploy to users
+
+![appdesigner](https://clarinet-app.github.io/Clarinet/images_wiki/appdesigner-delpoy.png)
