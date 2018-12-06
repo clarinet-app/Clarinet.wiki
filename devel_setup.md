@@ -1,0 +1,17 @@
+In order to make changes to Clarinet's code base please follow these one-time steps:
+
+1. Install Matlab R2018b, Signal Processing and Curve Fitting Toolboxes
+1. Clone or Fork Clarinet's github repository on your local drive
+1. Start Matlab and include Clarinet's local folder and all subfolders in your Matlab's path
+
+From now on, every time you want to modify Clarinet's code base:
+1. Start Matlab, then type "appdesigner" in Matlab's command line
+1. Click "Open" and select "Clarinet.mlapp" from Clarinet's main folder
+1. Modify the source or the GUI using appdesigner
+1. Click "Run" to run Clarinet within matlab's debugger environment
+
+In order to package Clarinet into a Matlab app:
+1. Start Matlab, then type "appdesiger" and open "Clarinet.mlapp"
+1. Click "Share" and select the first option "Matlab app"
+1. Allow a few seconds for the dependecy inspector to check all files to include
+1. Click "Package" to create a single Clarinet.mlappinstall file to deploy to users
