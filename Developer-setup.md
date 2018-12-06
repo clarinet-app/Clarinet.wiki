@@ -18,4 +18,4 @@ In order to package Clarinet into a Matlab app:
 1. Allow a few seconds for the dependecy inspector to check all files to include
 1. Click "Package" to create a single Clarinet.mlappinstall file to deploy to users
 
-![appdesigner](https://clarinet-app.github.io/Clarinet/images_wiki/appdesigner-delpoy.png)
+![delpoy](https://clarinet-app.github.io/Clarinet/images_wiki/appdesigner-delpoy.png)
