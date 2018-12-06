@@ -4,6 +4,8 @@ In order to make changes to Clarinet's code base please follow these one-time st
 1. Clone or Fork Clarinet's github repository on your local drive
 1. Start Matlab and include Clarinet's local folder and all subfolders in your Matlab's path
 
+![matlab-path](https://clarinet-app.github.io/Clarinet/images_wiki/matlab-path.png)
+
 From now on, every time you want to modify Clarinet's code base:
 1. Start Matlab, then type "appdesigner" in Matlab's command line
 1. Click "Open" and select "Clarinet.mlapp" from Clarinet's main folder
