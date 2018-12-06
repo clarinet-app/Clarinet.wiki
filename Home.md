@@ -2,4 +2,4 @@ Clarinet manual
 
 Developers
 
-1. [Setup your workstation ready to modify the source code](devel-setup)
+1. [Setup your workstation ready to modify the source code](devel_setup)
